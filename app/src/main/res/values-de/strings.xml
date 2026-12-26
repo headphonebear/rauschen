@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pink">Rosa</string>
+    <string name="pink_short">Rosa</string>
+    <string name="pink_text">Jede Oktave gleich stark, wie gleichmäßiger Regen.</string>
+    <string name="brown">Braun</string>
+    <string name="brown_short">Braun</string>
+    <string name="brown_text">Tief und weich, wie Brandung durchs geschlossene Fenster.</string>
+    <string name="white">Weiß</string>
+    <string name="white_short">Weiß</string>
+    <string name="white_text">Hell und zischend, wie ein Radio zwischen den Sendern.</string>
+    <string name="green">Grün</string>
+    <string name="green_short">Grün</string>
+    <string name="green_text">Wie Rosa, aber mit Betonung in der Mitte um 500\u00A0Hz.</string>
+    <string name="blue">Blau</string>
+    <string name="blue_short">Blau</string>
+    <string name="blue_text">Hell und dünn, wie ein feiner Wasserstrahl.</string>
+    <string name="violet">Violett</string>
+    <string name="violet_short">Violett</string>
+    <string name="violet_text">Fast nur noch Zischen.</string>
+    <string name="velvet">Velvet</string>
+    <string name="velvet_short">Velvet</string>
+    <string name="velvet_text">2000 zufällige Klicks pro Sekunde, soll glatter klingen als Weiß.</string>
+
+    <string name="more">%1$s + %2$s + %3$d weitere</string>
+    <string name="mix_text">Deine Mischung. Namen antippen für eine Farbe pur.</string>
+    <string name="only">Nur %1$s</string>
+
+    <string name="curve">Live-Kurve des Rauschens, links die tiefen Töne, rechts die hohen</string>
+    <string name="curve_idle">Die Kurve erscheint nach dem Start</string>
+    <string name="hz_100">100 Hz</string>
+    <string name="khz_1">1 kHz</string>
+    <string name="khz_10">10 kHz</string>
+
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="channel">Wiedergabe</string>
+    <string name="idle">Bereit</string>
+    <string name="playing">Läuft seit %1$s, Aussetzer: %2$d</string>
+    <string name="waiting">Pausiert, eine andere App spielt gerade</string>
+    <string name="failed">Audio ließ sich nicht öffnen: %1$s</string>
+    <string name="version">Version %1$s</string>
+</resources>

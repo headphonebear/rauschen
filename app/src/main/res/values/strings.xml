@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Rauschen</string>
+
+    <!-- Name in the title, a short form for the narrow space under a fader, and a description. -->
+    <string name="pink">Pink</string>
+    <string name="pink_short">Pink</string>
+    <string name="pink_text">Equally strong in every octave, like steady rain.</string>
+    <string name="brown">Brown</string>
+    <string name="brown_short">Brown</string>
+    <string name="brown_text">Deep and soft, like surf through a closed window.</string>
+    <string name="white">White</string>
+    <string name="white_short">White</string>
+    <string name="white_text">Bright and hissing, like a radio between stations.</string>
+    <string name="green">Green</string>
+    <string name="green_short">Green</string>
+    <string name="green_text">Like pink, but stronger in the middle around 500\u00A0Hz.</string>
+    <string name="blue">Blue</string>
+    <string name="blue_short">Blue</string>
+    <string name="blue_text">Bright and thin, like a fine jet of water.</string>
+    <string name="violet">Violet</string>
+    <string name="violet_short">Violet</string>
+    <string name="violet_text">Hardly more than hiss.</string>
+    <string name="velvet">Velvet</string>
+    <string name="velvet_short">Velvet</string>
+    <string name="velvet_text">2000 random clicks per second, said to sound smoother than white.</string>
+
+    <!-- For four or more colours: the two strongest and how many others there are. -->
+    <string name="more">%1$s + %2$s + %3$d more</string>
+    <string name="mix_text">Your mix. Tap a name to hear that colour alone.</string>
+    <string name="only">Only %1$s</string>
+
+    <string name="curve">Live curve of the noise, low tones on the left, high ones on the right</string>
+    <string name="curve_idle">The curve appears after the start</string>
+    <string name="hz_100">100 Hz</string>
+    <string name="khz_1">1 kHz</string>
+    <string name="khz_10">10 kHz</string>
+
+    <string name="start">Start</string>
+    <string name="stop">Stop</string>
+    <string name="channel">Playback</string>
+    <string name="idle">Ready</string>
+    <string name="playing">Playing for %1$s, dropouts: %2$d</string>
+    <string name="waiting">Paused, another app is playing</string>
+    <string name="failed">Could not open the audio output: %1$s</string>
+    <string name="version">Version %1$s</string>
+</resources>

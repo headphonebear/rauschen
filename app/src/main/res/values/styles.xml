@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="night">#17111D</color>
+    <color name="ink">#EFE7F3</color>
+    <color name="panel">#0A070E</color>
+    <color name="grid">#2A2131</color>
+    <color name="rail">#3A2F43</color>
+    <color name="soft">#B9ADC2</color>
+    <style name="Theme.Rauschen" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/night</item>
+        <item name="android:statusBarColor">@color/night</item>
+        <item name="android:navigationBarColor">@color/night</item>
+    </style>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pink">Розовый</string>
+    <string name="pink_short">Розовый</string>
+    <string name="pink_text">Одинаково сильный в каждой октаве, как ровный дождь.</string>
+    <string name="brown">Коричневый</string>
+    <string name="brown_short">Коричн.</string>
+    <string name="brown_text">Глубокий и мягкий, как прибой за закрытым окном.</string>
+    <string name="white">Белый</string>
+    <string name="white_short">Белый</string>
+    <string name="white_text">Яркий и шипящий, как радио между станциями.</string>
+    <string name="green">Зелёный</string>
+    <string name="green_short">Зелёный</string>
+    <string name="green_text">Как розовый, но сильнее в середине, около 500\u00A0Гц.</string>
+    <string name="blue">Синий</string>
+    <string name="blue_short">Синий</string>
+    <string name="blue_text">Высокий и тонкий, как тоненькая струйка воды.</string>
+    <string name="violet">Фиолетовый</string>
+    <string name="violet_short">Фиолет.</string>
+    <string name="violet_text">Почти одно шипение.</string>
+    <string name="velvet">Бархатный</string>
+    <string name="velvet_short">Бархат.</string>
+    <string name="velvet_text">2000 случайных щелчков в секунду. Говорят, звучит мягче белого.</string>
+
+    <string name="more">%1$s + %2$s + ещё %3$d</string>
+    <string name="mix_text">Своя смесь. Нажатие на название оставит только этот цвет.</string>
+    <string name="only">Только %1$s</string>
+
+    <string name="curve">Живая кривая шума: слева низкие звуки, справа высокие</string>
+    <string name="curve_idle">Кривая появится после запуска</string>
+    <string name="hz_100">100 Гц</string>
+    <string name="khz_1">1 кГц</string>
+    <string name="khz_10">10 кГц</string>
+
+    <string name="start">Старт</string>
+    <string name="stop">Стоп</string>
+    <string name="channel">Воспроизведение</string>
+    <string name="idle">Готово</string>
+    <string name="playing">Играет %1$s, сбоев: %2$d</string>
+    <string name="waiting">Пауза: играет другое приложение</string>
+    <string name="failed">Не удалось открыть аудиовыход: %1$s</string>
+    <string name="version">Версия %1$s</string>
+</resources>
